@@ -1,0 +1,21 @@
+name = "velox-auction-marketplace"
+compatibility_date = "2026-05-21"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "velox-auctions"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "00000000000000000000000000000000"
+
+[[r2_buckets]]
+binding = "VEHICLE_IMAGES"
+bucket_name = "velox-vehicle-images"
+
+[vars]
+ENVIRONMENT = "production"
+PUBLIC_SITE_URL = "https://velox-auctions.pages.dev"
+# Set DISCORD_WEBHOOK_URL in Cloudflare dashboard or with wrangler secret for registration alerts.

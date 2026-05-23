@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://velox-auctions.pages.dev/sitemap.xml
